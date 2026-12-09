@@ -1,0 +1,33 @@
+{
+  "name": "flowstate",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "main": "electron/main.js",
+  "description": "Unified productivity workspace for Kanban boards, focus timers, quick capture, and ambient soundscapes",
+  "author": "Caleb",
+  "scripts": {
+    "dev": "vite",
+    "start": "node --max-old-space-size=192 src/server/server.js",
+    "server": "node --max-old-space-size=192 src/server/server.js",
+    "dev:electron": "concurrently \"npm.cmd run dev\" \"set FLOWSTATE_DEV=1 && electron electron/main.js\"",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "lucide-react": "^0.344.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.66",
+    "@types/react-dom": "^18.2.22",
+    "@vitejs/plugin-react": "^4.2.1",
+    "concurrently": "^8.2.2",
+    "electron": "^30.0.1",
+    "vite": "^5.2.0"
+  }
+}
